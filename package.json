@@ -1,6 +1,6 @@
 {
-  "name": "eulises-motion",
-  "version": "0.1.0",
+  "name": "eulises-avila-motion",
+  "version": "0.1.1",
   "description": "Local vertical video rendering with animated titles, data graphics and SRT captions.",
   "type": "module",
   "license": "MIT",
@@ -11,10 +11,10 @@
   "homepage": "https://eulis.es/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/megamasterbit/eulises-motion.git"
+    "url": "git+https://github.com/megamasterbit/eulises-avila-motion.git"
   },
   "bin": {
-    "eulises-motion": "./bin/motion.js"
+    "eulises-avila-motion": "./bin/motion.js"
   },
   "engines": {
     "node": ">=22"

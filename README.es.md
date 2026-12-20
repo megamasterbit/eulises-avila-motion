@@ -1,4 +1,4 @@
-# Eulises Motion
+# Eulises Avila Motion
 
 [English](README.md) · **Español** · [Eulises Avila](https://eulis.es/) · [MIT](LICENSE)
 
@@ -11,8 +11,8 @@ Convierte una secuencia JSON y subtítulos SRT en un video vertical con títulos
 Necesitas Node.js 22 o superior, FFmpeg con libass y libx264, y una fuente compatible con Arial, como Liberation Sans. Las pruebas también usan ffprobe. No hay paquetes npm que instalar.
 
 ```sh
-git clone https://github.com/megamasterbit/eulises-motion.git
-cd eulises-motion
+git clone https://github.com/megamasterbit/eulises-avila-motion.git
+cd eulises-avila-motion
 npm run demo
 ```
 

@@ -1,4 +1,4 @@
-# Eulises Motion
+# Eulises Avila Motion
 
 **English** · [Español](README.es.md) · [Eulises Avila](https://eulis.es/) · [MIT](LICENSE)
 
@@ -11,8 +11,8 @@ Render vertical videos with animated titles, bar charts and SRT captions from a 
 Use Node.js 22 or later, FFmpeg with libass and libx264, and an Arial-compatible font such as Liberation Sans. Tests also use ffprobe. There are no npm dependencies to install.
 
 ```sh
-git clone https://github.com/megamasterbit/eulises-motion.git
-cd eulises-motion
+git clone https://github.com/megamasterbit/eulises-avila-motion.git
+cd eulises-avila-motion
 npm run demo
 ```
 

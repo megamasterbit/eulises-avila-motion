@@ -6,7 +6,7 @@ import {tmpdir} from 'node:os';
 import {resolve,join,extname} from 'node:path';
 import {compile,parseSrt} from '../src/timeline.js';
 
-const usage='eulises-motion STORY.json OUTPUT.mp4 [--srt captions.srt] [--video clip.mp4]';
+const usage='eulises-avila-motion STORY.json OUTPUT.mp4 [--srt captions.srt] [--video clip.mp4]';
 function main(args) {
   if (args.length===1 && args[0]==='--help') return console.log(usage);
   const [storyFile,output,...rest]=args;
@@ -22,7 +22,7 @@ function main(args) {
   const cues=paths.has('--srt')?parseSrt(readFileSync(paths.get('--srt'),'utf8')):[];
   const video=paths.get('--video');
   const script=compile(story,cues,Boolean(video));
-  const dir=mkdtempSync(join(tmpdir(),'eulises-motion-'));
+  const dir=mkdtempSync(join(tmpdir(),'eulises-avila-motion-'));
   try {
     writeFileSync(join(dir,'motion.ass'),script);
     const input=video?['-i',video]:['-f','lavfi','-i','color=c=0x081627:s=1080x1920:r=30'];
