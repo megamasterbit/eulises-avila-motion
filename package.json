@@ -1,0 +1,33 @@
+{
+  "name": "eulises-motion",
+  "version": "0.1.0",
+  "description": "Local vertical video rendering with animated titles, data graphics and SRT captions.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Eulises Avila",
+    "url": "https://eulis.es/"
+  },
+  "homepage": "https://eulis.es/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/megamasterbit/eulises-motion.git"
+  },
+  "bin": {
+    "eulises-motion": "./bin/motion.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/motion.js examples/story.json demo.mp4 --srt examples/demo.srt"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.es.md",
+    "docs"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "brand": "EULISES MOTION",
+  "duration": 6,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "label": "01   /   PLAN",
+      "title": "One story.",
+      "accent": "Three steps.",
+      "values": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "label": "02   /   EDIT",
+      "title": "Make each",
+      "accent": "frame count.",
+      "values": [
+        5,
+        3,
+        2
+      ]
+    }
+  ]
+}
